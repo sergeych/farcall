@@ -6,7 +6,7 @@ root = exports ? this
 #
 # See protocol at github: https://github.com/sergeych/farcall/
 #
-# provided under MIT license.
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 #
 # @author real.sergeych@gmail.com
 #

@@ -15,7 +15,7 @@ Gem::Specification.new do |spec|
     JSON and BOSS formats over streams and sockets.
     End
   spec.homepage      = "https://github.com/sergeych/farcall"
-  spec.license       = "MIT"
+  spec.license       = "Nonstandard"  # MITNC-1.0, see LICENSE.txt
 
   spec.files         = `git ls-files -z`.split("\x0")
   spec.executables   = spec.files.grep(%r{^bin/}) { |f| File.basename(f) }
